@@ -11,6 +11,6 @@ Mechanical Engineering AUTH graduate with an academic background in dynamics, vi
 - Design, modeling and control of robotic systems
 
 ## Technical Skills
-**Programming:** MATLAB-Simulink, Python, Arduino
-- **Engineering Software:** Altair HyperMesh-OptiStruct, Altair MotionView-MotionSolve
+**Programming:** MATLAB-Simulink, Python, Arduino\
+**Engineering Software:** Altair HyperMesh-OptiStruct, Altair MotionView-MotionSolve
 **CAD:** SolidWorks, Inventor, AutoCAD
