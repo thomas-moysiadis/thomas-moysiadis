@@ -12,5 +12,5 @@ Mechanical Engineering AUTH graduate with an academic background in dynamics, vi
 
 ## Technical Skills
 **Programming:** MATLAB-Simulink, Python, Arduino
-**Engineering Software:** Altair HyperMesh-OptiStruct, Altair MotionView-MotionSolve
+-**Engineering Software:** Altair HyperMesh-OptiStruct, Altair MotionView-MotionSolve
 **CAD:** SolidWorks, Inventor, AutoCAD
