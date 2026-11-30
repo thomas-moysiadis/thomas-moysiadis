@@ -10,4 +10,4 @@ Mechanical Engineering graduate from Aristotle University of Thessaloniki (AUTH)
 
 ## Technical Skills
 **Programming:** MATLAB-Simulink, Python, Arduino\
-**Engineering Software:** Altair HyperMesh-OptiStruct, Altair MotionView-MotionSolve
+**Engineering Software:** Altair HyperMesh-OptiStruct, Altair MotionView-MotionSolve, SolidWorks, Inventor, AutoCAD
