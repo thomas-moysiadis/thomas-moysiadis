@@ -1,6 +1,6 @@
 # Thomas Moysiadis
 
-Mechanical Engineering graduate with an academic background in dynamics, vibrations, and computational modeling and simulation. Project experience in multibody systems, finite-element analysis, experimental modal analysis, mechatronics, and control.
+Mechanical Engineering AUTH graduate with an academic background in dynamics, vibrations, and computational modeling and simulation. Project experience in multibody systems, finite-element analysis, experimental modal analysis, mechatronics, and control.
 
 ## Research Interests
 - Dynamics and vibrations
