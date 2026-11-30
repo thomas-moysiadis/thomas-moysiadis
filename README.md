@@ -1,10 +1,16 @@
 # Thomas Moysiadis
 
-Graduate Mechanical Engineer: Diploma in Mechanical Engineering (5-year integrated Master's), Aristotle University of Thessaloniki (AUTH). Experienced in dynamic modeling, control and simulation of mechanical systems.
+Mechanical Engineering graduate with an academic background in dynamics, vibrations, and computational modeling and simulation. Project experience in multibody systems, finite-element analysis, experimental modal analysis, mechatronics, and control.
 
-## Projects
-- **Diploma-Thesis-ABENICS**: multibody dynamic analysis of an over-actuated spherical joint (analytical DAE model in Python vs. a MotionView/MotionSolve contact model). English summary included.
-- **Water-Level-Control-of-Three-Interconnected-Tanks**: linear and nonlinear MPC under constraints and disturbances (MATLAB).
-- **Dynamic-Analysis-of-a-Ground-Vehicle**: modal analysis and time integration (Newmark, central difference) of a vehicle FE model (MATLAB).
-- **Arduino-Based-RC-Hovercraft**: control code for a hovercraft built for a mechatronics course.
-- **Experimental-Modal-Analysis**: impact-hammer testing of a cantilever beam (FRF estimation, modal parameter identification).
+## Research Interests
+- Dynamics and vibrations
+- Multibody systems
+- Flexible structures and compliant mechanisms
+- Computational modeling and simulation
+- Control and system identification
+- Design, modeling and control of robotic systems
+
+## Technical Skills
+**Programming:** MATLAB-Simulink, Python, Arduino
+**Engineering Software:** Altair HyperMesh-OptiStruct, Altair MotionView-MotionSolve
+**CAD:** SolidWorks, Inventor, AutoCAD
