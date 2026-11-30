@@ -3,7 +3,7 @@
 Mechanical Engineering AUTH graduate with an academic background in dynamics, vibrations, computational modeling and simulation. Project experience in multibody systems, finite-element analysis, experimental modal analysis, mechatronics, and control.
 
 ## Research Interests
-- Structural Dynamics and Multibody Dynamics
+- Structural Dynamics and Multibody Systems
 - Computational Modeling and Simulation
 - Control and System Identification
 - Design, Modeling and Control of Robotic Systems
